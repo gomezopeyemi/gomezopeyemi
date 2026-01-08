@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Gomez Emmanuel</h1>
-<h3 align="center">A passionate full-stack developer from Nigeria.</h3>
+<h1 align="center">Hi 🧘, I'm Gomez Emmanuel Opeyemi</h1>
+<h3 align="center">An aspiring full-stack developer from Nigeria.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=gomezopeyemi&label=Profile%20views&color=0e75b6&style=flat" alt="gomezopeyemi" /> </p>
 
@@ -7,13 +7,13 @@
 
 - 🔭 I’m currently working on [Real-time Chat Application](projectlink)
 
-- 🌱 I’m currently learning **Cources**
+- 🌱 I’m currently learning **React & js**
 
 - 👯 I’m looking to collaborate on **Hackathons & Game Jams**
 
 - 📝 I regularly write articles on [https://dev.to/zartarcyber](https://dev.to/zartarcyber)
 
-- 💬 Ask me about **React**
+- 💬 Ask me about **Web design**
 
 - 📫 How to reach me **gomezopeyemi@gmail.com**
 
