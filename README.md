@@ -13,7 +13,7 @@
 
 <h2 align="center">👤 <i>About me</i></h2>
 
-<img src="assets/eyes.png" width="100%" alt="Manga close-up of a pair of intense eyes">
+<img src="eyes.png" width="100%" alt="Manga close-up of a pair of intense eyes">
 <br><br>
 
 Hello there! I’m **Gomez**, a full-stack developer in Lagos, Nigeria. I’m building a multi-app studio focused on solving problems in the Nigerian market. Away from shipping, I explore abstract mathematics and new AI/ML architectures.
