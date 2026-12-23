@@ -1,4 +1,4 @@
-<img src="assets/banner.png" width="100%" alt="Welcome to Gomez's GitHub">
+<img src="banner.png" width="100%" alt="Welcome to Gomez's GitHub">
 
 ---
 
