@@ -43,25 +43,31 @@ Hello there! I’m **Gomez**, a full-stack developer in Lagos, Nigeria. I’m bu
 ---
 
 
+
 <h2 align="center">📈 Statistics</h2>
 
 <p align="center">
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=gomezopeyemi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F0C75E&icon_color=F0C75E&text_color=FFFFFF"
-    alt="GitHub Statistics"
+    src="https://github-readme-stats.vercel.app/api?username=gomezopeyemi&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF"
   />
   <img
     width="49%"
-    src="https://streak-stats.demolab.com?user=gomezopeyemi&theme=dark&hide_border=true&background=0D1117&ring=F0C75E&fire=F0C75E&currStreakLabel=F0C75E"
-    alt="GitHub Contribution Streak"
+    src="https://streak-stats.demolab.com?user=gomezopeyemi&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideLabels=FFFFFF&sideNums=FFFFFF&dates=999999"
   />
 </p>
 
 <br>
 
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=gomezopeyemi&bg_color=0D1117&color=FFFFFF&line=F0C75E&point=F0C75E&area=true&hide_border=true"
-  width="100%"
-  alt="GitHub Activity Graph"
-/>
+
+
+<h3 align="center">Contribution Activity</h3>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gomezopeyemi&bg_color=000000&color=FFFFFF&title_color=FFFFFF&line=FFFFFF&point=FFFFFF&area_color=808080&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
+</p>
+
