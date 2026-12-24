@@ -1,4 +1,4 @@
-<img src="Windblown Manga GitHub Welcome.gif.gif" width="100%" alt="Welcome to Gomez's GitHub">
+<img src="Windblown Manga GitHub Welcome.gif" width="100%" alt="Welcome to Gomez's GitHub">
 
 ---
 
