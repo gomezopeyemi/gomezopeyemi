@@ -1,4 +1,4 @@
-<img src="Windblown Manga GitHub Welcome.gif" width="100%" alt="Welcome to Gomez's GitHub">
+<img src="Windblown Manga GitHub Welcome(1).gif" width="100%" alt="Welcome to Gomez's GitHub">
 
 ---
 
@@ -16,7 +16,7 @@
 <img src="eyes.png" width="100%" alt="Manga close-up of a pair of intense eyes">
 <br><br>
 
-Hello there! I’m **Gomez**, a full-stack developer in Lagos, Nigeria. I’m building a multi-app studio focused on solving problems in the Nigerian market. Away from shipping, I explore abstract mathematics and new AI/ML architectures.
+Hello there! I’m **Gomez**, a full-stack developer who builds web and mobile apps end to end. I’m building a multi-app studio, and away from shipping I explore abstract mathematics and new AI/ML architectures.
 
 🏗️ *Building a multi-app development studio*<br>
 📱 *Web and mobile: React, Next.js, Flutter*<br>
@@ -49,7 +49,8 @@ Hello there! I’m **Gomez**, a full-stack developer in Lagos, Nigeria. I’m bu
 <p align="center">
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=gomezopeyemi&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF"
+    src="assets/stats.svg"
+    alt="GitHub stats"
   />
   <img
     width="49%"
