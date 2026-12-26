@@ -49,7 +49,7 @@ Hello there! I’m **Gomez**, a full-stack developer who builds web and mobile a
 <p align="center">
   <img
     width="49%"
-    src="assets/stats.svg"
+    src="stats.svg"
     alt="GitHub stats"
   />
   <img
